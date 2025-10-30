@@ -1,0 +1,24 @@
+{
+  "name": "anonymous-salary-comparison",
+  "version": "1.0.0",
+  "description": "Anonymous Salary Comparison Tool using Zama FHE",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "keywords": ["fhe", "zama", "salary", "privacy", "blockchain"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "fhevm": "^0.6.2",
+    "fhevm-contracts": "^0.2.4"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "network": "sepolia",
+  "contractAddress": "0x4eEB5424d0Ba27790Fc3D79bab3B273Ae2f71b6A",
+  "deployer": "0x5ce38CfB6698c437d76436DF6d5f30355FDE6a8c",
+  "timestamp": "2025-10-08T11:48:37.299Z",
+  "blockNumber": 9368410,
+  "contractName": "AnonymousSalaryComparisonDemo"
+}
